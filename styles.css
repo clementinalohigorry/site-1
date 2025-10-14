@@ -1,0 +1,52 @@
+h1 {
+	color: #300478;
+}
+body{
+	background-color: #ffd8ad;
+	background-repeat: no-repeat;
+	background-position: top right;
+}
+.redParagraph{
+	color: #050300;
+}
+p{
+	color: #050300;
+}
+
+h3{
+	color:#5472a1;
+	font-family: verdana;
+	text-align:center ;
+}
+img{
+	border-radius: 25px;
+}
+img:hover{
+	border-radius: 100px;
+}
+ul{
+	list-style-type: none;
+	background-color:#f07a26 ;
+	overflow: hidden;
+}
+ul li{
+	float: left;
+	text-align: center;
+
+}
+ul li a{
+	text-decoration: none;
+	padding:10px;
+		display: block;
+	width: 100px;
+}
+ul li a{
+	text-decoration: none;
+}
+li a:hover {
+	background-color: #000;
+}
+.active{
+	font-weight: bold;
+	border-bottom:solid 2px #566 ;
+}
